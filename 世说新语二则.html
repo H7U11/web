@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>《世说新语》二则</title>
+<style>:root{color-scheme:light;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@600;900&display=swap" media="print" onload="this.media='all'">
+<style>
+/* 版式：单栏学习长卷；百草园用草木绿，三味书屋用书桌褐；课文原句一律楷体 */
+:root{
+  --bg:#f2f6ef; --card:#ffffff; --fg:#1e2b23; --muted:#5b6b60; --line:#d3ded2;
+  --green:#2b7a4b; --green-soft:#e0efdc; --wood:#8a5230; --wood-soft:#f2e6d6;
+  --berry:#8c2d62; --gold:#f2bd24; --gold-soft:#fdf0c4; --blue:#2a6c8f; --blue-soft:#dcedf4; --berry-soft:#f5dfea;
+  --head:"Noto Serif SC","Songti SC","STSong",serif;
+  --body:system-ui,-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;
+  --kai:"Kaiti SC","STKaiti","KaiTi","楷体","LXGW WenKai",serif;
+  --brush:"Ma Shan Zheng","Kaiti SC","STKaiti","KaiTi",serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#121a16; --card:#1a241f; --fg:#e3ece3; --muted:#9cae9f; --line:#2f3f35;
+  --green:#79cb94; --green-soft:#1f3a29; --wood:#dca57a; --wood-soft:#392a1e;
+  --berry:#eb93c0; --gold:#e5b94a; --gold-soft:#433711; --blue:#86c5e2; --blue-soft:#193746; --berry-soft:#45233a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121a16; --card:#1a241f; --fg:#e3ece3; --muted:#9cae9f; --line:#2f3f35;
+  --green:#79cb94; --green-soft:#1f3a29; --wood:#dca57a; --wood-soft:#392a1e;
+  --berry:#eb93c0; --gold:#e5b94a; --gold-soft:#433711; --blue:#86c5e2; --blue-soft:#193746; --berry-soft:#45233a; color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--fg);font:16px/1.85 var(--body)}
+*{box-sizing:border-box}
+.wrap{max-width:960px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--head);line-height:1.35;text-wrap:balance;margin:0}
+h1{font-family:var(--body);font-weight:700;color:var(--green);font-size:clamp(2.3rem,8vw,4.4rem);letter-spacing:.04em}
+h1 span{white-space:nowrap}
+h2{font-size:1.65rem;font-weight:900;margin-bottom:6px}
+h3{font-size:1.12rem;font-weight:600;margin-bottom:8px}
+p{margin:0 0 .8em} p:last-child{margin-bottom:0}
+header{padding-block:32px 18px}
+.byline{color:var(--muted);margin-top:4px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+nav .wrap{display:flex;gap:8px;align-items:center;padding-block:8px}
+.links{display:flex;gap:4px;overflow-x:auto;flex:1;min-width:0;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.links::-webkit-scrollbar{display:none}
+.fs{flex:none;display:inline-flex;align-items:center;gap:6px;background:var(--green-soft);color:var(--green);border:1.5px solid var(--green);border-radius:99px;padding:4px 14px;font-size:.92rem;font-weight:700;white-space:nowrap}
+.fs svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:20;width:max-content;max-width:calc(100% - 32px);margin:0;background:var(--fg);color:var(--bg);border-radius:10px;padding:10px 16px;font-size:.92rem}
+html:fullscreen{background:var(--bg);overflow:auto}
+html:-webkit-full-screen{background:var(--bg);overflow:auto}
+nav a{white-space:nowrap;color:var(--fg);text-decoration:none;padding:4px 12px;border-radius:99px;font-size:.92rem}
+nav a:hover{background:var(--green-soft)}
+section{padding-block:44px 4px}
+.lead{color:var(--muted);max-width:40em;margin-bottom:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;min-width:0}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.g2,.g3{grid-template-columns:minmax(0,1fr)}
+@media(min-width:700px){.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:700px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stack{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+figure{margin:0} svg{display:block;width:100%;height:auto}
+.pic{border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+:root[data-theme="dark"] .pic svg{filter:brightness(.82)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pic svg{filter:brightness(.82)}}
+figcaption{font-size:.86rem;color:var(--muted);padding-top:6px}
+q,.kai{font-family:var(--kai);font-size:1.08em}
+blockquote{margin:0;font-family:var(--kai);font-size:1.2rem;line-height:2.05}
+button{font:inherit;color:inherit;cursor:pointer}
+.chip{background:var(--card);border:1.5px solid var(--line);border-radius:99px;padding:3px 14px;font-size:.92rem}
+.chip[aria-pressed="true"]{border-color:var(--green);background:var(--green-soft);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-block:12px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.hs{cursor:pointer}
+.hs circle{fill:#fff;stroke:#1e2b23;stroke-width:2.5}
+.hs text{font:700 20px var(--body);fill:#1e2b23}
+.hs.on circle{fill:#ffd426;stroke-width:4}
+.info{min-height:8.5em}
+.tag{display:inline-block;font-size:.78rem;border-radius:4px;padding:0 8px;margin-right:6px;background:var(--gold-soft)}
+/* 结构图 */
+.strip{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:3px}
+@media(max-width:899px){.strip{grid-template-columns:repeat(12,minmax(0,1fr))}}
+@media(max-width:559px){.strip{grid-template-columns:repeat(8,minmax(0,1fr))}}
+.cell{border:0;border-radius:5px;padding:12px 0;font-size:.85rem;font-variant-numeric:tabular-nums}
+.cell.p1{background:var(--green-soft)} .cell.p2{background:var(--gold-soft)} .cell.p3{background:var(--wood-soft)}
+.cell.on{box-shadow:inset 0 0 0 3px var(--fg);font-weight:800}
+.legend{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:.88rem;margin-block:10px 14px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px}
+/* 课文标注 */
+.k{border-radius:3px;transition:background .2s}
+.hl-c .k[data-k="c"]{background:var(--gold-soft)}
+.hl-s .k[data-k="s"]{background:var(--green-soft)}
+.hl-a .k[data-k="a"]{background:var(--blue-soft)}
+.hl-t .k[data-k="t"]{background:var(--berry-soft)}
+.hl-v .k[data-k="v"]{background:var(--wood-soft);box-shadow:0 2px 0 var(--wood)}
+.recite .k{color:transparent;background:transparent!important;box-shadow:none!important;border-bottom:2px solid var(--green);cursor:pointer;user-select:none;border-radius:0}
+.recite .k.show{color:var(--green)}
+.hl-y .k[data-k="y"],.hl-n .k[data-k="n"]{background:var(--gold-soft)}
+.hl-d .k[data-k="d"]{background:var(--berry-soft)}
+.hl-w .k[data-k="w"]{background:var(--green-soft)}
+.hl-m .k[data-k="m"]{background:var(--blue-soft)}
+.hl-p .k[data-k="p"]{background:var(--wood-soft)}
+.words{display:flex;flex-wrap:wrap;gap:8px}
+.word{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:4px 12px;min-width:5.5em;line-height:1.5}
+.word b{font-family:var(--kai);font-size:1.2rem;font-weight:400;display:block}
+.word small{color:var(--green);visibility:hidden}
+.word[aria-pressed="true"] small{visibility:visible}
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:12px}
+@media(max-width:700px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.steps .chip{border-radius:8px;padding:6px 4px}
+#trap .t{opacity:0;transition:opacity .4s,transform .45s cubic-bezier(.5,0,1,1)}
+#trap .on{opacity:1}
+#trap .sieve{transform:translate(290px,236px) rotate(-26deg)}
+#trap[data-step="6"] .sieve{transform:translate(290px,294px) rotate(0deg)}
+#trap[data-step="6"] .stick{transform:translate(70px,30px)}
+#trap[data-step="6"] .rope{transform:translateY(14px)}
+.flow{display:grid;gap:10px;grid-template-columns:minmax(0,1fr);counter-reset:f;padding:0;list-style:none;margin:14px 0}
+.flow li{counter-increment:f;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+@media(min-width:560px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:900px){.flow{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.flow li::before{content:counter(f);display:inline-block;font:900 1.3rem var(--head);color:var(--blue);margin-right:8px}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;min-width:0}
+summary{cursor:pointer;font-weight:700}
+details>div{padding-top:10px;border-top:1px dashed var(--line);margin-top:10px}
+.plaque{font:38px var(--brush);fill:#e9c373;letter-spacing:8px}
+.sing{font:24px var(--kai);fill:#5c351f}
+table{border-collapse:collapse;width:100%;background:var(--card)}
+th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+thead th:nth-child(2){background:var(--green-soft)} thead th:nth-child(3){background:var(--wood-soft)}
+tbody th{white-space:nowrap}
+.scroll{overflow-x:auto}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;align-items:center;padding-block:8px;border-bottom:1px dashed var(--line)}
+.pair:last-child{border:0}
+.pair span:first-child{text-align:right}
+.pair em{font-style:normal;color:var(--berry);font-weight:700}
+.q{margin-bottom:12px}
+.opts{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr))}
+.opt{text-align:left;background:var(--bg);border:1.5px solid var(--line);border-radius:8px;padding:8px 12px}
+.opt.right{border-color:var(--green);background:var(--green-soft);font-weight:700}
+.opt.wrong{border-color:var(--berry);background:var(--berry-soft)}
+.fb{margin-top:10px;font-size:.93rem}
+.score{font:900 1.2rem var(--head);color:var(--green);font-variant-numeric:tabular-nums}
+textarea{width:100%;min-height:150px;font:1.1rem/1.9 var(--kai);color:var(--fg);background:var(--bg);border:1.5px solid var(--line);border-radius:8px;padding:12px;resize:vertical}
+.checks{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.9rem;color:var(--muted);margin-top:8px}
+.checks .ok{color:var(--green);font-weight:700}
+ul{padding-left:1.3em;margin:.3em 0}
+footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;color:var(--muted);font-size:.86rem}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+button,summary,a{touch-action:manipulation}
+@media (pointer:coarse){
+  nav a,.fs,.chip,.opt{min-height:44px}
+  nav a{display:inline-flex;align-items:center}
+  .cell{min-height:44px}
+  summary{padding-block:6px}
+  .word{padding-block:8px}
+}
+@media (min-width:700px) and (max-width:1200px) and (pointer:coarse){body{font-size:17px}}
+@media (max-width:599px){
+  .hs circle{r:27px}
+  .hs text{font-size:30px;transform:translateY(3px)}
+  section{padding-top:32px}
+  header{padding-block:22px 12px}
+  h1{font-size:clamp(1.6rem,8.4vw,2.6rem);letter-spacing:.02em}
+  h2{font-size:1.4rem}
+  .card{padding:14px}
+  blockquote{font-size:1.14rem}
+  th,td{padding:8px;font-size:.9rem}
+  .words{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr))}
+  .word{min-width:0}
+}
+@media (orientation:landscape) and (max-height:500px){figure>.pic,figure.pic{max-width:calc((100vh - 90px) * 1.7);margin-inline:auto}h1{font-size:2.2rem}header{padding-block:16px 10px}}
+@media (max-width:359px){.fs span{display:none}.fs{min-width:44px;justify-content:center;padding-inline:0}}
+/* 首图按屏幕高度限宽，矮屏幕上收紧标题区 */
+#hero{max-width:calc(46vh * 1.778);margin-inline:auto}
+#hsChips{justify-content:center}
+@media (pointer:coarse){.hs circle{r:27px}.hs text{font-size:28px;transform:translateY(2px)}}
+@media (min-width:600px) and (max-height:850px){
+  header{padding-block:14px 8px}
+  h1{font-size:2.4rem}
+  .byline{margin-top:0;font-size:.92rem}
+  #hero{max-width:calc(44vh * 1.778)}
+  #hsChips{margin-block:8px;gap:6px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+
+.strip.s7{grid-template-columns:repeat(7,minmax(0,1fr))}
+.flow.f3{grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.flow.f3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.kw{font:inherit;color:inherit;background:var(--gold-soft);border:0;border-bottom:2px solid var(--gold);border-radius:3px;padding:0 4px;cursor:pointer}
+.kw[aria-pressed="true"]{background:var(--green-soft);border-bottom-color:var(--green);font-weight:700}
+.kwnote{min-height:3.4em;margin-top:8px;color:var(--green);font-size:.95rem}
+.orig{margin:6px 0 0;font:1rem/1.7 var(--kai);color:var(--green)}
+.rev{margin-top:6px;font-size:.85rem;padding:2px 12px}
+.scroll .t4{min-width:640px}
+thead th:nth-child(4){background:var(--blue-soft)}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:.95rem;margin-top:10px}
+.check input{width:20px;height:20px;margin-top:5px;accent-color:var(--green);flex:none}
+.ref{color:var(--muted);font-size:.9rem}
+/* 紧凑版面与缩图 */
+body{line-height:1.7}
+p{margin:0 0 .6em}
+section{padding-block:28px 0}
+h2{font-size:1.45rem;margin-bottom:4px}
+.lead{margin-bottom:12px}
+.card{padding:12px 16px}
+.grid,.stack{gap:10px}
+.flow{margin:10px 0}
+.info{min-height:6.5em}
+.chips{margin-block:8px}
+figure.pic{max-width:640px;margin-inline:auto}
+#hero{max-width:min(520px,calc(38vh*1.778));margin-inline:auto}
+#quiz{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:10px;margin-bottom:10px}
+.q{margin:0}
+textarea{min-height:120px}
+@media(max-width:599px){section{padding-top:22px}.card{padding:12px}}
+/* 全文 */
+.fulltext{padding:12px 14px}
+.para{margin:0 0 .4em;padding:4px 8px;border-radius:8px;font:1.05rem/2 var(--kai)}
+.para:last-child{margin-bottom:0}
+.para.on{background:var(--gold-soft)}
+.pn{display:inline-block;min-width:1.6em;height:1.6em;line-height:1.6em;text-align:center;font:700 .76rem var(--body);background:var(--green-soft);color:var(--green);border-radius:99px;margin-right:6px;vertical-align:.1em}
+.verse{display:block;margin:.2em 0 .2em 1.6em;line-height:1.9}
+.hl-lead .k-lead{background:var(--green-soft);border-bottom:2px solid var(--green)}
+.hl-poem .k-poem{background:var(--berry-soft);border-bottom:2px solid var(--berry)}
+.ans{margin-top:10px;font-size:.95rem}
+.ans p{font-family:var(--kai);font-size:1.05rem;line-height:1.95}
+
+
+/* 紧凑版式：缩小插图，收紧间距 */
+body{font-size:15px;line-height:1.7}
+.wrap{max-width:820px}
+header{padding-block:16px 8px}
+h1{font-size:clamp(1.6rem,6vw,2.4rem)}
+h2{font-size:1.35rem;margin-bottom:4px}
+h3{font-size:1.05rem;margin-bottom:4px}
+p{margin-bottom:.5em}
+section{padding-block:24px 0}
+.lead{margin-bottom:10px}
+.card{padding:12px 14px;border-radius:10px}
+.grid,.stack{gap:8px}
+.grid[style]{margin-top:8px!important}
+.card[style*="margin-top"],details[style*="margin-top"]{margin-top:8px!important}
+h3[style]{margin-top:16px!important}
+blockquote{font-size:1.1rem;line-height:1.8}
+.chips{margin-block:8px;gap:6px}
+.flow{gap:8px;margin-block:8px}
+.flow li{padding:8px 10px}
+details{padding:8px 12px}
+th,td{padding:6px 10px}
+.info{min-height:7em}
+.q{margin-bottom:8px}
+textarea{min-height:110px}
+footer{margin-top:28px;padding-block:14px 24px}
+main figure.pic,main #hero{width:100%;max-width:520px;margin-inline:auto}
+main .g4{max-width:640px;gap:8px}
+.full p{position:relative;font-family:var(--kai);font-size:1.1rem;line-height:1.8;margin:0;padding-left:2em;text-align:justify}
+.full p>b{position:absolute;left:0;font:.75rem/2.6 var(--body);color:var(--muted)}
+.full .part{margin:12px 0 4px;color:var(--green)}
+.full .part:first-child{margin-top:0}
+.full .part.p3{color:var(--wood)}
+@media (max-width:599px){
+  body{font-size:15px}
+  section{padding-top:20px}
+  header{padding-block:12px 6px}
+  h2{font-size:1.25rem}
+  .card{padding:10px 12px}
+  blockquote,.full p{font-size:1.06rem}
+  main figure.pic{max-width:92%}
+  main #hero{max-width:100%}
+}
+
+/* 字号调节、顶部工具栏、全文弹窗 */
+html{font-size:calc(var(--fz,1)*100%)}
+body{font-size:.9375rem!important}
+nav .wrap{max-width:none}
+.tools{display:flex;gap:6px;flex:none;margin-left:auto}
+.fs{justify-content:center;min-height:34px;cursor:pointer}
+.fs.open{background:var(--green);color:var(--bg)}
+dialog{width:min(720px,calc(100% - 20px));max-width:none;max-height:90vh;max-height:90dvh;padding:0;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--fg);overflow:hidden}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+.dbar{display:flex;gap:6px;align-items:center;padding:8px 12px;border-bottom:1px solid var(--line)}
+.dbar h2{margin:0 auto 0 0;font-size:1.15rem}
+.dbody{overflow:auto;overscroll-behavior:contain;padding:12px 16px 20px;min-height:0}
+@media (max-width:359px){.fs.open,.dbar .fs{padding-inline:10px}}
+@media (max-width:399px){.dbar h2{font-size:1rem}.dbar .fs{padding-inline:10px}}
+/* 段首空两格、字号菜单、折叠目录 */
+.full p{text-indent:2em}
+.full p>b{text-indent:0}
+.fzbox{position:relative;flex:none}
+.fzmenu{position:absolute;right:0;top:calc(100% + 6px);z-index:30;display:grid;gap:2px;min-width:7em;padding:6px;background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.fzmenu button{border:0;background:none;border-radius:6px;padding:7px 12px;text-align:left;white-space:nowrap}
+.fzmenu button[aria-pressed="true"]{background:var(--green-soft);color:var(--green);font-weight:700}
+.menubtn{display:none}
+nav a.cur{background:var(--green-soft);color:var(--green);font-weight:700}
+nav.compact .menubtn{display:inline-flex}
+nav.compact .links{display:none;position:absolute;left:0;right:0;top:100%;padding:10px 12px 12px;gap:8px;grid-template-columns:repeat(auto-fit,minmax(7.5em,1fr));background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 10px 20px rgba(0,0,0,.15);max-height:70vh;overflow:auto}
+nav.compact.menu-open .links{display:grid}
+nav.compact .links a{display:flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+nav.compact .links a.cur{border-color:var(--green);background:var(--green-soft)}
+@media (max-width:429px){nav .fs{padding-inline:10px;font-size:.85rem}nav .wrap{gap:6px;padding-inline:10px}#fsText{display:none}}
+@media (max-width:359px){nav .wrap{gap:4px;padding-inline:6px}nav .tools{gap:4px}nav .fs,nav .fs.open{padding-inline:7px;min-width:0}}
+/* 字号、全屏：纯图标按钮 */
+.fs.icon{border-radius:10px}
+#fsText{display:none}
+nav .fs.icon,.dbar .fs.icon{width:40px;height:40px;min-width:0;padding:0;justify-content:center}
+.fs.icon svg{width:20px;height:20px;stroke-width:2}
+@media (pointer:coarse){nav .fs.icon,.dbar .fs.icon{width:44px;height:44px}}
+@media (max-width:359px){nav .fs.icon{width:36px}}
+/* 本页全文：段号在左，段首空两格 */
+.full .para{position:relative;margin:0 0 .3em;padding:2px 6px 2px 2em;border-radius:8px;font:1.1rem/1.9 var(--kai);text-indent:2em;text-align:justify}
+.full .para .pn{position:absolute;left:2px;top:.55em;margin:0;text-indent:0}
+.full .verse{text-indent:0;margin-left:2em}
+.dbody .chips{margin-top:0}
+
+/* 本课配色：水墨黛蓝为主，竹青、梅红、暖赭点缀，古雅清朗 */
+:root{--bg:#f5f4f0;--card:#fffefb;--fg:#262a38;--muted:#646879;--line:#dddbd3;--green:#3f4f84;--green-soft:#e3e7f5;--wood:#86603a;--wood-soft:#f2e8d9;--berry:#9c3d5c;--berry-soft:#f6e1e8;--gold:#d9a62e;--gold-soft:#f8ecc4;--blue:#2f7266;--blue-soft:#ddefe9;}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#13151c;--card:#1c1f29;--fg:#e6e7ee;--muted:#a2a6b6;--line:#333848;--green:#9fb0ee;--green-soft:#252c4a;--wood:#d4aa7e;--wood-soft:#382c1e;--berry:#e996b0;--berry-soft:#432533;--gold:#e0b44c;--gold-soft:#3f3412;--blue:#83cdbd;--blue-soft:#17382f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#13151c;--card:#1c1f29;--fg:#e6e7ee;--muted:#a2a6b6;--line:#333848;--green:#9fb0ee;--green-soft:#252c4a;--wood:#d4aa7e;--wood-soft:#382c1e;--berry:#e996b0;--berry-soft:#432533;--gold:#e0b44c;--gold-soft:#3f3412;--blue:#83cdbd;--blue-soft:#17382f;color-scheme:dark}
+
+.cell.p4{background:var(--blue-soft)}
+.cell{overflow-wrap:anywhere}
+.sg{border-radius:4px}.sg.on{background:var(--gold-soft)}
+.fn{border:0;border-bottom:2px dotted var(--green);background:none;padding:0;font:inherit;text-indent:0;display:inline}
+.fn sup{color:var(--green);font:.65em var(--body)}
+.notebox{position:sticky;top:-12px;z-index:2;margin:0 0 8px;font-size:.95rem;box-shadow:0 6px 14px rgba(0,0,0,.12)}
+.full h3.tt{text-align:center;margin:14px 0 0}
+.full .by{text-indent:0;padding:0;text-align:center;color:var(--muted);font-size:.9rem;margin:0 0 4px}
+.full .para.poem{text-indent:0;text-align:center;padding-inline:6px}
+.full .trans{font:.98rem/1.8 var(--body);color:var(--muted);text-indent:2em;padding:0 6px 0 2em}
+/* 字号、全屏图标缩小 */
+nav .fs.icon,.dbar .fs.icon{width:30px;height:30px;min-height:0;border-radius:8px;border-width:1px}
+.fs.icon svg{width:15px;height:15px}
+@media (pointer:coarse){nav .fs.icon,.dbar .fs.icon{width:34px;height:34px}.fs.icon svg{width:16px;height:16px}}
+@media (max-width:359px){nav .fs.icon{width:30px}}
+.hl-key mark{background:var(--gold-soft);color:inherit;border-bottom:2px solid var(--gold)}
+mark{background:none;color:inherit}
+.tabs .card{margin-top:8px}
+</style>
+<style>
+/* 朗读控件 */
+.rdbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.rdbar[hidden]{display:none}
+.rdbar.rd-dlg{position:sticky;top:-12px;z-index:3;margin:-12px -16px 10px;padding:10px 16px 8px;background:var(--card,var(--surface,#fff));border-bottom:1px solid var(--line,#d3ded2)}
+.rdbar.rd-modal{padding:.4rem .95rem;border-bottom:1px solid var(--line,#d3ded2);background:var(--surface,var(--card,#fff));flex:none}
+.rdbar button,.rdbar select{font:inherit;font-size:.9rem;line-height:1.3;color:var(--fg,var(--ink,#1e2b23));background:var(--card,var(--surface,#fff));border:1.5px solid var(--line,#d3ded2);border-radius:99px;padding:3px 14px;cursor:pointer;min-height:32px}
+.rdbar button[aria-pressed="true"]{border-color:var(--green,var(--accent,#2b7a4b));background:var(--green-soft,var(--surface2,#e0efdc));font-weight:700}
+.rdbar select{max-width:12em}
+.rd-now{background:var(--gold-soft,rgba(240,190,50,.28));border-radius:6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+</style>
+</head>
+<body>
+<nav aria-label="页面导航"><div class="wrap"><button type="button" class="fs open" id="openText" aria-haspopup="dialog">课文全文</button><button type="button" class="fs menubtn" id="menuBtn" aria-expanded="false" aria-controls="links">☰ 目录</button><div class="links" id="links"><a href="#start">学习目标</a><a href="#map">文章结构</a><a href="#word">文言词语</a><a href="#snow">两个比喻</a><a href="#upright">方正</a><a href="#debate">辩一辩</a><a href="#polite">敬辞谦辞</a><a href="#taste">品语言</a><a href="#skill">学文言</a><a href="#practice">练一练</a></div><div class="tools"><div class="fzbox"><button type="button" class="fs fzbtn icon" aria-expanded="false" aria-label="字号" title="字号"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 19L8 5l6 14M4.2 14h7.6M14.5 19l3.75-9L22 19M15.8 16h4.9"/></svg></button><div class="fzmenu" hidden><button type="button" data-fz="0">小</button><button type="button" data-fz="1">标准</button><button type="button" data-fz="2">大</button><button type="button" data-fz="3">较大</button><button type="button" data-fz="4">特大</button></div></div><button type="button" class="fs icon" id="fsBtn" aria-label="全屏" title="全屏" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="fsIcon" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg><span id="fsText">全屏</span></button></div></div></nav>
+<header class="wrap"><h1><span>《世说新语》二则</span></h1><p class="byline">刘义庆 · 七年级语文上册第8课　《咏雪》《陈太丘与友期行》</p></header>
+<p class="toast" id="toast" role="status" hidden></p>
+<main><div class="wrap">
+<div style="padding-top:20px"><figure class="pic" id="hero"><svg viewBox="0 0 960 540" role="img" aria-label="左：寒雪日谢太傅与子侄在窗前论诗；右：陈元方在家门前与父亲的友人对话"><rect width="480" height="540" fill="#e9dfcc"/><rect y="400" width="480" height="140" fill="#a98a68"/><rect x="50" y="60" width="380" height="220" fill="#8d9bb5" stroke="#6d4228" stroke-width="12"/><circle cx="227" cy="110" r="3" fill="#fff"/><circle cx="395" cy="84" r="2" fill="#fff"/><circle cx="336" cy="96" r="3" fill="#fff"/><circle cx="360" cy="86" r="4" fill="#fff"/><circle cx="171" cy="81" r="2" fill="#fff"/><circle cx="284" cy="179" r="2" fill="#fff"/><circle cx="185" cy="95" r="4" fill="#fff"/><circle cx="279" cy="87" r="4" fill="#fff"/><circle cx="125" cy="129" r="4" fill="#fff"/><circle cx="383" cy="221" r="2" fill="#fff"/><circle cx="357" cy="221" r="3" fill="#fff"/><circle cx="87" cy="128" r="2" fill="#fff"/><circle cx="347" cy="106" r="3" fill="#fff"/><circle cx="276" cy="108" r="4" fill="#fff"/><circle cx="122" cy="218" r="3" fill="#fff"/><circle cx="348" cy="246" r="2" fill="#fff"/><circle cx="114" cy="220" r="4" fill="#fff"/><circle cx="389" cy="120" r="3" fill="#fff"/><circle cx="111" cy="212" r="4" fill="#fff"/><circle cx="94" cy="216" r="2" fill="#fff"/><circle cx="378" cy="124" r="3" fill="#fff"/><circle cx="410" cy="208" r="3" fill="#fff"/><circle cx="222" cy="191" r="4" fill="#fff"/><circle cx="294" cy="164" r="3" fill="#fff"/><circle cx="189" cy="118" r="4" fill="#fff"/><circle cx="186" cy="92" r="4" fill="#fff"/><circle cx="215" cy="206" r="3" fill="#fff"/><circle cx="237" cy="258" r="3" fill="#fff"/><circle cx="209" cy="227" r="2" fill="#fff"/><circle cx="122" cy="203" r="3" fill="#fff"/><circle cx="146" cy="265" r="3" fill="#fff"/><circle cx="139" cy="197" r="3" fill="#fff"/><circle cx="82" cy="243" r="2" fill="#fff"/><circle cx="347" cy="218" r="3" fill="#fff"/><circle cx="236" cy="249" r="3" fill="#fff"/><circle cx="366" cy="199" r="4" fill="#fff"/><circle cx="295" cy="89" r="2" fill="#fff"/><circle cx="200" cy="193" r="4" fill="#fff"/><circle cx="402" cy="88" r="2" fill="#fff"/><circle cx="220" cy="237" r="4" fill="#fff"/><circle cx="410" cy="186" r="3" fill="#fff"/><circle cx="259" cy="243" r="3" fill="#fff"/><circle cx="73" cy="190" r="3" fill="#fff"/><circle cx="148" cy="228" r="2" fill="#fff"/><circle cx="314" cy="87" r="2" fill="#fff"/><circle cx="209" cy="105" r="4" fill="#fff"/><path d="M240 60V280" stroke="#6d4228" stroke-width="8"/><g transform="translate(150 330) scale(1.25)"><path d="M-26 86L-20 8Q0-4 20 8L26 86Z" fill="#5b5f86"/><path d="M-8 6L0 26L8 6" stroke="#f4efe2" stroke-width="3" fill="none"/><circle cy="-18" r="21" fill="#f0c9a0"/><path d="M-22-20Q-20-44 2-40Q24-40 22-18Q4-32-22-20Z" fill="#6a6a6a"/><circle cy="-44" r="9" fill="#6a6a6a"/><path d="M-8 -6q8 22 16 0" fill="#8a8a8a"/></g><g transform="translate(290 360) scale(0.95)"><path d="M-26 86L-20 8Q0-4 20 8L26 86Z" fill="#7c8f6a"/><path d="M-8 6L0 26L8 6" stroke="#f4efe2" stroke-width="3" fill="none"/><circle cy="-18" r="21" fill="#f0c9a0"/><path d="M-22-20Q-20-44 2-40Q24-40 22-18Q4-32-22-20Z" fill="#241a14"/><circle cy="-44" r="9" fill="#241a14"/></g><g transform="translate(380 362) scale(0.95)"><path d="M-26 86L-20 8Q0-4 20 8L26 86Z" fill="#b4546c"/><path d="M-8 6L0 26L8 6" stroke="#f4efe2" stroke-width="3" fill="none"/><circle cy="-18" r="21" fill="#f0c9a0"/><path d="M-22-20Q-20-44 2-40Q24-40 22-18Q4-32-22-20Z" fill="#241a14"/><circle cy="-44" r="9" fill="#241a14"/></g><rect x="190" y="420" width="90" height="16" fill="#6d4228"/><rect x="480" width="480" height="540" fill="#d8e8ee"/><rect x="480" y="390" width="480" height="150" fill="#c8b48c"/><circle cx="900" cy="80" r="36" fill="#ffd566"/><rect x="510" y="190" width="200" height="200" fill="#efe6d2"/><path d="M490 200L610 120L730 200Z" fill="#4d4a55"/><rect x="565" y="250" width="90" height="140" fill="#6d4228"/><g transform="translate(640 300) scale(1.0)"><path d="M-26 86L-20 8Q0-4 20 8L26 86Z" fill="#3f7a78"/><path d="M-8 6L0 26L8 6" stroke="#f4efe2" stroke-width="3" fill="none"/><circle cy="-18" r="21" fill="#f0c9a0"/><path d="M-22-20Q-20-44 2-40Q24-40 22-18Q4-32-22-20Z" fill="#241a14"/><circle cy="-44" r="9" fill="#241a14"/></g><g transform="translate(805 285) scale(1.2)"><path d="M-26 86L-20 8Q0-4 20 8L26 86Z" fill="#8a6a3c"/><path d="M-8 6L0 26L8 6" stroke="#f4efe2" stroke-width="3" fill="none"/><circle cy="-18" r="21" fill="#f0c9a0"/><path d="M-22-20Q-20-44 2-40Q24-40 22-18Q4-32-22-20Z" fill="#241a14"/><circle cy="-44" r="9" fill="#241a14"/></g><path d="M840 350H930V390H840Z" fill="#7a4a2a"/><circle cx="885" cy="405" r="30" fill="none" stroke="#4d3320" stroke-width="8"/><path d="M885 375v60M855 405h60" stroke="#4d3320" stroke-width="4"/><path d="M480 0V540" stroke="#fff" stroke-width="8"/><g class="hs" data-i="0" tabindex="0" role="button"><circle cx="150" cy="235" r="21"/><text x="150" y="242" text-anchor="middle">1</text></g><g class="hs" data-i="1" tabindex="0" role="button"><circle cx="260" cy="110" r="21"/><text x="260" y="117" text-anchor="middle">2</text></g><g class="hs" data-i="2" tabindex="0" role="button"><circle cx="380" cy="290" r="21"/><text x="380" y="297" text-anchor="middle">3</text></g><g class="hs" data-i="3" tabindex="0" role="button"><circle cx="805" cy="215" r="21"/><text x="805" y="222" text-anchor="middle">4</text></g><g class="hs" data-i="4" tabindex="0" role="button"><circle cx="610" cy="330" r="21"/><text x="610" y="337" text-anchor="middle">5</text></g></svg></figure><p style="margin:8px 0 0;color:var(--muted);font-size:.9rem;text-align:center">左边是《咏雪》，右边是《陈太丘与友期行》。点一点数字或名称。</p><div class="chips" id="hsChips"></div><div class="card info" id="hsInfo" aria-live="polite"></div></div>
+<section id="start">
+<h2>这一课学什么</h2>
+<div class="grid g3"><div class="card"><h3>读通文言</h3><p>借助注释疏通文意，反复诵读培养文言语感，用自己的话讲故事。</p></div><div class="card"><h3>读懂人物</h3><p>欣赏古代少年的聪慧和方正，传承仁爱、诚信等美德。</p></div><div class="card"><h3>学称谓</h3><p>了解谦辞和敬辞，在交际中恰当使用。</p></div></div><div class="grid g2" style="margin-top:10px"><div class="card"><h3>作者：刘义庆</h3><ul><li><b>403—444</b>，南朝宋宗室，彭城（今江苏徐州）人</li><li>袭封临川王</li><li>爱好文学，招聚文学之士</li><li>《世说新语》一般认为是他和门下文士博采众书编纂而成</li></ul></div><div class="card"><h3>《世说新语》</h3><p>古代笔记小说的代表作，分德行、言语、政事、文学等36门，记述汉末至魏晋士人的言谈逸事，兼有文学价值和史料价值。</p><p>鲁迅评价它“记言则玄远冷隽，记行则高简瑰丽”。《咏雪》选自“言语”，《陈太丘与友期行》选自“方正”。</p></div></div><div class="card" style="margin-top:10px"><h3>读题：“言语”与“方正”</h3><p>“言语”指善于应对、妙语隽永；“方正”指品行刚正，坚持原则，不怕因做正确的事而得罪人。带着这两个词去读两个故事。</p></div><h3 style="margin-top:16px">字词积累 <small style="font-weight:400;color:var(--muted)">先自己读，再点一下看拼音</small></h3><div class="words" id="words"></div>
+</section>
+<section id="map">
+<h2>一张图看懂结构</h2>
+<p class="lead">两则故事都很短，也都很传神。点任意一格看这一层写什么。</p>
+<div class="strip" id="strip" style="grid-template-columns:repeat(7,minmax(0,1fr))"></div><div class="legend"><span><i style="background:var(--green-soft);border:1px solid var(--green)"></i>《咏雪》</span><span><i style="background:var(--gold-soft);border:1px solid var(--gold)"></i>《陈太丘与友期行》</span></div><div class="card" id="segInfo" aria-live="polite"></div><h3 style="margin-top:16px">六要素讲故事</h3><div class="scroll"><table class="t4"><thead><tr><th>要素</th><th>《咏雪》</th><th>《陈太丘与友期行》</th></tr></thead><tbody><tr><th>时间</th><td>寒雪日</td><td>约定的正午及之后</td></tr><tr><th>地点</th><td>谢家</td><td>陈家门外</td></tr><tr><th>人物</th><td>谢太傅、胡儿、兄女</td><td>陈太丘、元方、友人</td></tr><tr><th>起因</th><td>雪骤，谢安发问</td><td>友人失约，太丘离去</td></tr><tr><th>经过</th><td>两个晚辈作答</td><td>友人怒骂，元方反驳</td></tr><tr><th>结果</th><td>公大笑乐</td><td>友人惭，元方入门不顾</td></tr></tbody></table></div>
+</section>
+<section id="word">
+<h2>积累文言词语</h2>
+<p class="lead">联系成语记实词，注意古今异义。</p>
+<div class="scroll"><table class="t4"><thead><tr><th>词语</th><th>文中意思</th><th>联系记忆</th></tr></thead><tbody><tr><th>儿女</th><td>子女，泛指小辈</td><td>古今异义</td></tr><tr><th>骤</th><td>急</td><td>暴风骤雨</td></tr><tr><th>拟</th><td>相比</td><td>比拟</td></tr><tr><th>若</th><td>如</td><td>未若：不如</td></tr><tr><th>期</th><td>约定</td><td>不期而遇</td></tr><tr><th>去</th><td>离开</td><td>扬长而去</td></tr><tr><th>乃</th><td>才</td><td>太丘去后乃至</td></tr><tr><th>引</th><td>拉</td><td>引弓</td></tr><tr><th>顾</th><td>回头看</td><td>相顾</td></tr></tbody></table></div><h3 style="margin-top:16px">虚词不虚</h3><div class="grid g3"><div class="card"><h3>差</h3><p>“大体”，胡儿的回答带着思虑未定的意味。</p></div><div class="card"><h3>未若</h3><p>扣住前一个回答，从容自信。</p></div><div class="card"><h3>则</h3><p>“则是无信”“则是无礼”，语气斩截有力。</p></div></div>
+</section>
+<section id="snow">
+<h2>撒盐，还是柳絮</h2>
+<p class="lead">没有唯一答案，依据课文、合乎情理即可。先想想你的看法，再点开。</p>
+<div class="tabs" data-tabs><div class="chips"><button type="button" class="chip" aria-pressed="true">撒盐空中</button><button type="button" class="chip" aria-pressed="false">柳絮因风起</button><button type="button" class="chip" aria-pressed="false">谢安的态度</button></div><div class="card"><blockquote>撒盐空中差可拟。</blockquote><p>颜色和下落之态与盐相近，写出雪的急骤。宋人陈善认为米雪（霰）正像撒盐。</p></div><div class="card" hidden><blockquote>未若柳絮因风起。</blockquote><p>写出大雪纷扬的情态，让人联想到春天，意蕴更丰富。后世称才女为“咏絮之才”。</p></div><div class="card" hidden><blockquote>公大笑乐。</blockquote><p>文中并未评定优劣。他为晚辈的才情高兴，可见长辈的慈爱。</p></div></div><div class="card" style="margin-top:10px"><h3>问答还押韵</h3><p>“似、拟、起”同韵，一问两答像在联句。</p></div>
+</section>
+<section id="upright">
+<h2>元方的“方正”</h2>
+<p class="lead">对话中语气一层层变化：客人先恭、后倨、终惭；元方由有礼到直斥，最后不顾而去。</p>
+<div class="grid g4"><div class="card"><h3>懂得信</h3><p>“日中不至，则是无信”。</p></div><div class="card"><h3>懂得礼</h3><p>“对子骂父，则是无礼”。</p></div><div class="card"><h3>有理有据</h3><p>先讲事实，再下判断，落落大方。</p></div><div class="card"><h3>维护尊严</h3><p>入门不顾，守住父亲和自己的尊严。</p></div></div><h3 style="margin-top:16px">分角色朗读提示</h3><div class="grid g2"><div class="card"><h3>友人</h3><p>理直气壮、声调高昂地指责别人失信，对自己迟到避而不谈。</p></div><div class="card"><h3>元方</h3><p>气愤却不急躁，平静、机智地回击。</p></div></div>
+</section>
+<section id="debate">
+<h2>元方“入门不顾”失礼吗</h2>
+<p class="lead">两种角度都能成立，说出你的理由。</p>
+<div class="grid g2"><div class="card"><h3>有点过头</h3><p>友人已经惭愧示好，又是长辈，应当以礼相待。</p></div><div class="card"><h3>并不失礼</h3><p>友人既不讲理也不讲敬，“非人哉”骂的是元方的父亲；七岁孩子以此表明态度。</p></div></div>
+</section>
+<section id="polite">
+<h2>敬辞与谦辞</h2>
+<p class="lead">称对方用敬辞，称自己用谦辞，不能用反。</p>
+<div class="scroll"><table class="t4"><thead><tr><th>称呼对象</th><th>敬辞（称对方）</th><th>谦辞（称自己）</th></tr></thead><tbody><tr><th>父亲</th><td>令尊、尊君</td><td>家父、家君、家严</td></tr><tr><th>母亲</th><td>令堂</td><td>家母、家慈</td></tr><tr><th>儿子</th><td>令郎</td><td>——</td></tr><tr><th>女儿</th><td>令爱</td><td>——</td></tr></tbody></table></div><p class="ref" style="margin-top:8px">另如“垂爱”“垂问”，用于别人对自己的行动。</p>
+</section>
+<section id="taste">
+<h2>品语言：以言写人</h2>
+<p class="lead">点一点带下划线的词。</p>
+<div class="stack" id="tasteBox"></div>
+</section>
+<section id="skill">
+<h2>学文言的方法</h2>
+<p class="lead">勾选你打算试一试的，选择会保存在这台设备上。</p>
+<div class="grid" id="skills"></div>
+</section>
+<section id="practice">
+<h2>练一练</h2>
+<p class="lead">先做选择题检查理解，再挑战思考题和仿写。</p>
+<div id="quiz"></div><p class="score" id="score" aria-live="polite"></p><button type="button" class="chip" id="reset">重做一遍</button><h3 style="margin-top:22px">思考题</h3><div class="stack"><details><summary>1. 两个比喻哪个更好？说明理由。</summary><div>言之成理即可。可从形似与神似、意蕴与场景（雪骤）等角度比较。</div></details><details><summary>2. 文中哪些地方体现陈元方的“方正”？</summary><div>懂得信、懂得礼、辩驳有理有据、以“入门不顾”维护尊严。</div></details><details><summary>3. 两则故事在写法上有什么相通之处？</summary><div>都很短而传神：选材集中，主要以言写人，辅以环境、动作、神态；善用虚词；都反映家庭教养与家风。</div></details></div><h3 style="margin-top:22px">仿写小练笔</h3><div class="grid g2"><div class="card"><h3>雪的比喻句</h3><p>仿照咏雪，为雪或雨写比喻句，说说好在哪里。</p><textarea id="w0" data-need="像|因为" placeholder="大雪像……，因为……"></textarea><div class="checks"></div><details class="ans"><summary>看参考示例</summary><div><p>大雪像天上撕碎的信纸，纷纷扬扬地寄往每一户人家。因为它又轻又白，落下来悄无声息，让人忍不住想伸手接一封。</p><p class="ref">仿写要点：抓住颜色、形状、姿态的相似点；有意味更好。</p></div></details></div><div class="card"><h3>改写故事</h3><p>用现代汉语生动地讲“陈太丘与友期行”，写出神态和语气。</p><textarea id="w1" data-need="元方|友人|信" placeholder="正午过去很久了……"></textarea><div class="checks"></div><details class="ans"><summary>看参考示例</summary><div><p>太阳偏西了，那位友人才慢悠悠地赶到。看见元方在门口玩，他问：“你父亲在家吗？”元方放下手里的石子，恭恭敬敬地答：“等您很久您没来，已经走了。”友人一听就变了脸……元方仰起头：“约好正午，您没到，是不守信；当着儿子骂父亲，是没礼貌。”</p><p class="ref">仿写要点：不逐字翻译；人物语言要符合身份和性格。</p></div></details></div></div><div class="card" style="margin-top:10px"><h3>拓展阅读</h3><p>读一读“小时了了”“望梅止渴”等《世说新语》小故事，把发现讲给同学或家长听。</p></div>
+</section>
+
+</div></main>
+<footer><div class="wrap">依据提供的《〈世说新语〉二则》课文、注释和教师教学用书整理。课文全文、注释及参考译文据提供的文本收录，请以课本为准；拼音、仿写示例及部分归纳为补充内容。插图为示意画。</div></footer>
+<dialog id="textDlg" aria-labelledby="dlgTitle">
+<div class="dbar"><h2 id="dlgTitle">课文全文</h2><div class="fzbox"><button type="button" class="fs fzbtn icon" aria-expanded="false" aria-label="字号" title="字号"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 19L8 5l6 14M4.2 14h7.6M14.5 19l3.75-9L22 19M15.8 16h4.9"/></svg></button><div class="fzmenu" hidden><button type="button" data-fz="0">小</button><button type="button" data-fz="1">标准</button><button type="button" data-fz="2">大</button><button type="button" data-fz="3">较大</button><button type="button" data-fz="4">特大</button></div></div><button type="button" class="fs" id="closeText">关闭</button></div>
+<div class="dbody" tabindex="0" autofocus><div class="chips"><button type="button" class="chip" data-show="#fulltext .trans" aria-pressed="false">显示参考译文</button><span class="ref">点带虚线的词语看课下注释</span></div><p class="card notebox" id="notebox" aria-live="polite" hidden></p><div class="full fulltext" id="fulltext"><h3 class="tt">咏雪</h3><p class="by">《世说新语》</p><p class="para"><span class="sg" data-p="1"><button type="button" class="fn" data-note="<b>谢太傅</b>：即谢安（320—385），字安石，陈郡阳夏（jiǎ）（今河南太康）人，东晋政治家。死后追赠为太傅。">谢太傅<sup>①</sup></button>寒雪日<button type="button" class="fn" data-note="<b>内集</b>：把家里人聚集在一起。">内集<sup>②</sup></button>，与<button type="button" class="fn" data-note="<b>儿女</b>：子女，这里泛指小辈，包括侄儿侄女。">儿女<sup>③</sup></button>讲论<button type="button" class="fn" data-note="<b>文义</b>：文章的义理。">文义<sup>④</sup></button>。</span><span class="sg" data-p="2"><button type="button" class="fn" data-note="<b>俄而</b>：不久，一会儿。">俄而<sup>⑤</sup></button>雪<button type="button" class="fn" data-note="<b>骤</b>：急。">骤<sup>⑥</sup></button>，公欣然曰：“白雪纷纷<button type="button" class="fn" data-note="<b>何所似</b>：像什么。">何所似<sup>⑦</sup></button>？”兄子<button type="button" class="fn" data-note="<b>胡儿</b>：即谢朗，字长度，小名胡儿，谢安次兄谢据的长子。">胡儿<sup>⑧</sup></button>曰：“撒盐空中<button type="button" class="fn" data-note="<b>差可拟</b>：大体可以相比。差，大体。拟，相比。">差可拟<sup>⑨</sup></button>。”兄女曰：“<button type="button" class="fn" data-note="<b>未若</b>：不如，不及。">未若<sup>⑩</sup></button>柳絮<button type="button" class="fn" data-note="<b>因风</b>：乘风。因，趁、乘。">因风<sup>⑪</sup></button>起。”公大笑乐。</span><span class="sg" data-p="3">即<button type="button" class="fn" data-note="<b>公大兄无奕女</b>：指东晋诗人谢道韫（yùn），谢无奕之女，聪慧有才辩。无奕，谢安长兄谢奕，字无奕。">公大兄无奕女<sup>⑫</sup></button>，左将军<button type="button" class="fn" data-note="<b>王凝之</b>：字叔平，书法家王羲之的次子，曾任左将军。">王凝之<sup>⑬</sup></button>妻也。</span></p><p class="trans" hidden>谢太傅在一个寒冷的下雪天把家里人聚集到一起，给子侄们讲论文章的义理。一会儿雪下急了，谢太傅兴致勃勃地说：“这纷纷扬扬的白雪像什么呢？”侄子胡儿说：“把盐撒到空中大概可以比拟。”侄女道韫说：“不如比作柳絮随风而起。”谢太傅开怀大笑。侄女道韫就是谢太傅长兄无奕的女儿，左将军王凝之的妻子。</p><h3 class="tt">陈太丘与友期行</h3><p class="by">《世说新语》</p><p class="para"><span class="sg" data-p="4"><button type="button" class="fn" data-note="<b>陈太丘</b>：即陈寔（shí）（104—186或187），字仲弓，东汉颍川许县（今河南许昌东）人。曾任太丘长。太丘，县名，治所在今河南永城西北。">陈太丘<sup>①</sup></button>与友<button type="button" class="fn" data-note="<b>期行</b>：相约同行。期，约定。">期行<sup>②</sup></button>，期<button type="button" class="fn" data-note="<b>日中</b>：正午时分。">日中<sup>③</sup></button>。过中不至，太丘<button type="button" class="fn" data-note="<b>舍去</b>：丢下（他）而离开。舍，舍弃。去，离开。">舍去<sup>④</sup></button>，去后<button type="button" class="fn" data-note="<b>乃</b>：才。">乃<sup>⑤</sup></button>至。</span><span class="sg" data-p="5"><button type="button" class="fn" data-note="<b>元方</b>：即陈纪（129—199），字元方，陈寔的长子。">元方<sup>⑥</sup></button>时年七岁，门外戏。客问元方：“<button type="button" class="fn" data-note="<b>尊君在不（fǒu）</b>：令尊在不在？尊君，对别人父亲的尊称。不，同&quot;否&quot;。">尊君在不<sup>⑦</sup></button>？”答曰：“待君久不至，已去。”</span><span class="sg" data-p="6">友人便怒曰：“非人哉！与人期行，<button type="button" class="fn" data-note="<b>相委而去</b>：丢下我走了。相，表示动作偏指一方。委，舍弃。">相委而去<sup>⑧</sup></button>。”元方曰：“君与<button type="button" class="fn" data-note="<b>家君</b>：对人谦称自己的父亲。">家君<sup>⑨</sup></button>期日中。日中不至，则是无信；对子骂父，则是无礼。”</span><span class="sg" data-p="7">友人惭，下车<button type="button" class="fn" data-note="<b>引</b>：拉，牵拉。">引<sup>⑩</sup></button>之。元方入门不<button type="button" class="fn" data-note="<b>顾</b>：回头看。">顾<sup>⑪</sup></button>。</span></p><p class="trans" hidden>陈太丘与友人相约同行，约定在正午，过了正午（友人）还没到，太丘便丢下（他）（自己）离开了，（太丘）离开后（友人）才到。元方当时七岁，在门外玩耍。客人问元方：“令尊在不在？”（元方）回答说：“（家父）等了您好久（您）没来，已经离开了。”友人就生气了，说：“真不是人啊！和人家相约同行，却丢下我自己走了。”元方说：“您和家父约定在正午（同行）。正午时您没来，就是没有信用；对着儿子骂父亲，就是没有礼貌。”朋友惭愧，下车来拉元方。元方走进门里连头也不回。</p></div></div>
+</dialog>
+<script>
+(function(){
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const fsBtn=$('#fsBtn'),root=document.documentElement;
+const fsOn=()=>document.fullscreenElement||document.webkitFullscreenElement;
+let toastTimer;
+function toast(){const t=$('#toast');t.textContent='当前浏览器不支持网页全屏。可换用电脑或平板浏览器打开，手机横屏阅读画面也会更大。';t.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.hidden=true,4500)}
+fsBtn.onclick=()=>{
+  const f=fsOn()?(document.exitFullscreen||document.webkitExitFullscreen):(root.requestFullscreen||root.webkitRequestFullscreen);
+  if(!f){toast();return}
+  try{const r=f.call(fsOn()?document:root);if(r&&r.catch)r.catch(toast)}catch(e){toast()}};
+function fsSync(){const on=!!fsOn();fsBtn.setAttribute('aria-pressed',on);fsBtn.setAttribute('aria-label',on?'退出全屏':'全屏');fsBtn.title=on?'退出全屏':'全屏';$('#fsText').textContent=on?'退出全屏':'全屏';
+  $('#fsIcon').setAttribute('d',on?'M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5':'M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5')}
+['fullscreenchange','webkitfullscreenchange'].forEach(n=>document.addEventListener(n,fsSync));
+document.addEventListener('webkitfullscreenerror',toast);
+fsSync();
+const spots=[["谢太傅内集", "咏雪", "谢太傅寒雪日内集，与儿女讲论文义。", "寒雪天把家里人聚在一起，给小辈讲论文章义理，气氛融洽儒雅。"], ["白雪纷纷何所似", "咏雪", "撒盐空中差可拟", "雪下急了，谢安欣然发问；胡儿先答：撒盐空中大体可以相比。"], ["柳絮因风起", "咏雪", "未若柳絮因风起。", "兄女谢道韫的回答让谢安“大笑乐”。"], ["客问元方", "陈太丘与友期行", "日中不至，则是无信；对子骂父，则是无礼。", "七岁的元方从“信”和“礼”两方面反驳友人。"], ["入门不顾", "陈太丘与友期行", "元方入门不顾。", "友人惭愧下车来拉他，元方走进门里，头也不回。"]];
+const hsEls=$$('.hs');
+function pick(i){const s=spots[i];
+  $('#hsInfo').innerHTML=`<h3>${i+1}. ${s[0]} <span class="tag">${s[1]}</span></h3>${s[2]?`<blockquote>${s[2]}</blockquote>`:''}<p>${s[3]}</p>`;
+  hsEls.forEach(e=>e.classList.toggle('on',+e.dataset.i===i));
+  $$('#hsChips button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));}
+spots.forEach((s,i)=>{const b=el('button','chip',`${i+1} ${s[0]}`);b.onclick=()=>pick(i);$('#hsChips').append(b)});
+hsEls.forEach(e=>{e.setAttribute('aria-label',spots[+e.dataset.i][0]);e.onclick=()=>pick(+e.dataset.i);e.onkeydown=k=>{if(k.key==='Enter'||k.key===' '){k.preventDefault();pick(+e.dataset.i)}}});
+pick(0);
+[["俄而", "é ér"], ["雪骤", "xuě zhòu"], ["差可拟", "chā kě nǐ"], ["未若", "wèi ruò"], ["谢道韫", "xiè dào yùn"], ["王凝之", "wáng níng zhī"], ["陈寔", "chén shí"], ["期行", "qī xíng"], ["舍去", "shě qù"], ["尊君在不", "zūn jūn zài fǒu"], ["相委而去", "xiāng wěi ér qù"], ["惭", "cán"]].forEach(w=>{const b=el('button','word',`<b>${w[0]}</b><small>${w[1]}</small>`);b.setAttribute('aria-pressed','false');
+  b.onclick=()=>b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');$('#words').append(b)});
+const segs=[[1, 1, "雪日内集", "十五个字交代时间、事件、人物和环境。"], [2, 2, "咏雪问答", "一问两答。问话是诗，回答也是诗，三句话描摹了“雪骤”之景。"], [3, 3, "交代身份", "点明兄女是谢道韫、王凝之之妻，暗含对她才华的欣赏。"], [4, 4, "期行舍去", "先把是非交代清楚：相约在前，过中不至，太丘离开合乎道理。"], [5, 5, "客问元方", "客人有礼地问，元方彬彬有礼地答。"], [6, 6, "怒骂与反驳", "友人无理又无礼，元方据理直斥，仍称对方为“君”。"], [7, 7, "惭而引之", "友人惭愧示好，元方入门不顾。"]], parts=[[1, 3, "《咏雪》"], [4, 7, "《陈太丘与友期行》"]], N=7, NAMES=["雪日内集", "咏雪问答", "交代身份", "期行舍去", "客问元方", "怒骂与反驳", "惭而引之"];
+let curSeg=null;
+function mark(r){$$('#fulltext [data-p]').forEach(e=>e.classList.toggle('on',!!r&&+e.dataset.p>=r[0]&&+e.dataset.p<=r[1]))}
+function seg(p){const s=segs.find(s=>p>=s[0]&&p<=s[1]);curSeg=s;
+  $$('.cell').forEach((c,i)=>c.classList.toggle('on',i+1>=s[0]&&i+1<=s[1]));
+  $('#segInfo').innerHTML=`<h3>${NAMES?'':'第'+s[0]+(s[1]>s[0]?'—'+s[1]:'')+'段　'}${s[2]}</h3><p>${s[3]} <button type="button" class="chip" data-go="${s[0]}">在全文中查看</button></p>`;}
+for(let p=1;p<=N;p++){const k=parts.findIndex(x=>p>=x[0]&&p<=x[1]);const b=el('button','cell p'+(k+1),NAMES?NAMES[p-1]:p);b.type='button';b.setAttribute('aria-label',NAMES?NAMES[p-1]:'第'+p+'段');b.onclick=()=>seg(p);$('#strip').append(b)}
+seg(1);
+$$('[data-t]').forEach(b=>b.onclick=()=>{const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);$('#fulltext').classList.toggle('hl-'+b.dataset.t,on)});
+$$('[data-tabs]').forEach(t=>{const bs=[...t.querySelectorAll('.chips button')],cs=[...t.children].slice(1);
+  bs.forEach((b,i)=>b.onclick=()=>{bs.forEach((x,j)=>x.setAttribute('aria-pressed',i===j));cs.forEach((c,j)=>c.hidden=i!==j)})});
+[["公[[欣然]]曰：“白雪纷纷何所似？”", "写谢安兴致勃勃，与后文“大笑乐”呼应，显出长辈的和蔼。"], ["撒盐空中[[差]]可拟。", "“大体”，不假思索率先回答，又有点心里没底。"], ["[[未若]]柳絮因风起。", "“不如”，经过比较后的回答，从容自信。"], ["太丘[[舍去]]，去后乃至。", "“舍”“去”写出太丘守时果断。"], ["元方入门不[[顾]]。", "连头也不回，写出元方态度坚决。"]].forEach(t=>{const c=el('div','card'),note=el('p','kwnote','');note.setAttribute('aria-live','polite');
+  const bq=el('blockquote','',t[0].replace(/\[\[(.+?)\]\]/,'<button type="button" class="kw" aria-pressed="false">$1</button>'));
+  const b=bq.querySelector('.kw');b.onclick=()=>{const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);note.textContent=on?t[1]:''};
+  c.append(bq,note);$('#tasteBox').append(c)});
+[["借助注释", "先自己读懂，再讨论。"], ["反复诵读", "读准停顿，熟读成诵。"], ["联系成语", "用熟悉的成语记文言实词。"], ["讲给别人听", "合上书用自己的话讲故事。"]].forEach((s,i)=>{const c=el('div','card',`<h3>${s[0]}</h3><p>${s[1]}</p><label class="check"><input type="checkbox"><span>我打算试一试</span></label>`);$('#skills').append(c);
+  const x=c.querySelector('input');x.checked=store.get('shishuo-sk'+i)==='1';x.onchange=()=>store.set('shishuo-sk'+i,x.checked?'1':'0')});
+const qs=[["《世说新语》的编撰者一般认为是：", ["刘孝标", "陈寿", "司马迁", "刘义庆"], 3, "南朝宋刘义庆和门下文士编纂。"], ["“与儿女讲论文义”中的“儿女”指：", ["小辈，包括侄儿侄女", "邻居的孩子", "自己的儿子和女儿", "学生"], 0, "古今异义。"], ["“撒盐空中差可拟”的“差”意思是：", ["差遣", "差劲", "差别", "大体"], 3, "差，大体。"], ["“相委而去”的“委”意思是：", ["丢下", "委屈", "委托", "弯曲"], 0, "委，舍弃。"], ["“尊君”和“家君”分别是：", ["谦称对方父亲、尊称自己父亲", "都称自己父亲", "尊称对方父亲、谦称自己父亲", "都是谦称"], 2, "称谓有敬有谦。"], ["元方批评友人的两点是：", ["无情、无义", "无信、无礼", "懒惰、贪心", "无知、无能"], 1, "日中不至是无信，对子骂父是无礼。"], ["《陈太丘与友期行》选自《世说新语》的：", ["德行", "方正", "言语", "雅量"], 1, "《咏雪》选自“言语”。"], ["成语“咏絮之才”赞美的是：", ["口才好的男子", "善于种树的人", "有文学才华的女子", "记性好的孩子"], 2, "出自谢道韫咏雪。"]];
+let right=0,done=0;
+function quiz(){right=done=0;$('#quiz').innerHTML='';$('#score').textContent='';
+  qs.forEach((q,i)=>{const c=el('div','card q',`<h3>${i+1}. ${q[0]}</h3>`),o=el('div','opts'),f=el('p','fb');f.setAttribute('aria-live','polite');
+    q[1].forEach((t,j)=>{const b=el('button','opt','ABCD'[j]+'. '+t);b.type='button';b.onclick=()=>{if(c.dataset.done)return;c.dataset.done=1;done++;
+      o.children[q[2]].classList.add('right');if(j===q[2]){right++;f.textContent='答对了。'+q[3]}else{b.classList.add('wrong');f.textContent='再想想，正确答案是 '+'ABCD'[q[2]]+'。'+q[3]}
+      $('#score').textContent=`已答 ${done} / ${qs.length} 题，答对 ${right} 题`};o.append(b)});
+    c.append(o,f);$('#quiz').append(c)});}
+$('#reset').onclick=quiz;quiz();
+$$('textarea[data-need]').forEach(t=>{const need=t.dataset.need.split('|'),box=t.nextElementSibling,key='shishuo-'+t.id;
+  t.value=store.get(key)||'';
+  function upd(){box.innerHTML='<span>试试用上：</span>'+need.map(w=>{const h=t.value.includes(w);return `<span class="${h?'ok':''}">${h?'✓':'○'} ${w}</span>`}).join('')+`<span>${t.value.replace(/\s/g,'').length} 字</span>`}
+  t.oninput=()=>{upd();store.set(key,t.value)};upd()});
+const dlg=$('#textDlg');
+$('#openText').onclick=()=>{$$('.fzmenu').forEach(m=>m.hidden=true);if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');document.documentElement.style.overflow='hidden'};
+const unlock=()=>document.documentElement.style.overflow='';
+$('#closeText').onclick=()=>{if(dlg.close)dlg.close();else dlg.removeAttribute('open');unlock()};
+dlg.addEventListener('close',unlock);
+dlg.onclick=e=>{if(e.target===dlg)$('#closeText').click()};
+
+const sizes=[.875,1,1.15,1.3,1.5];let fz=1;
+try{const v=localStorage.getItem('shishuo-fz');if(v!==null&&sizes[v])fz=+v}catch(e){}
+const navEl=$('nav'),menuBtn=$('#menuBtn'),links=$('#links');
+function closeMenus(){navEl.classList.remove('menu-open');menuBtn.setAttribute('aria-expanded','false');
+  $$('.fzmenu').forEach(m=>m.hidden=true);$$('.fzbtn').forEach(x=>x.setAttribute('aria-expanded','false'))}
+function layout(){navEl.classList.remove('compact');
+  const c=innerWidth<1100||matchMedia('(pointer:coarse)').matches||links.scrollWidth>links.clientWidth+1;
+  navEl.classList.toggle('compact',c);if(!c)closeMenus();
+  root.style.scrollPaddingTop=(navEl.offsetHeight+8)+'px'}
+function setFz(n){fz=n;root.style.setProperty('--fz',sizes[fz]);
+  $$('.fzmenu button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.fz===fz));
+  try{localStorage.setItem('shishuo-fz',fz)}catch(e){}
+  layout()}
+$$('.fzbtn').forEach(b=>b.onclick=()=>{const m=b.nextElementSibling,open=m.hidden;closeMenus();m.hidden=!open;b.setAttribute('aria-expanded',open)});
+$$('.fzmenu button').forEach(b=>b.onclick=()=>{setFz(+b.dataset.fz);closeMenus()});
+menuBtn.onclick=()=>{const open=!navEl.classList.contains('menu-open');closeMenus();navEl.classList.toggle('menu-open',open);menuBtn.setAttribute('aria-expanded',open)};
+links.addEventListener('click',e=>{if(e.target.closest('a'))closeMenus()});
+document.addEventListener('click',e=>{if(!e.target.closest('.fzbox,#menuBtn,#links'))closeMenus()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenus()});
+function spy(){let cur;const y=navEl.offsetHeight+40;
+  $$('#links a').forEach(a=>{if($(a.getAttribute('href')).getBoundingClientRect().top<=y)cur=a});
+  $$('#links a').forEach(a=>a.classList.toggle('cur',a===cur))}
+addEventListener('scroll',spy,{passive:true});
+addEventListener('resize',layout);
+setFz(fz);spy();
+$('#openText').addEventListener('click',()=>mark(null));
+$('#segInfo').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;e.stopPropagation();$('#openText').click();mark(curSeg);
+  const p=$('#fulltext [data-p="'+b.dataset.go+'"]'),box=$('#textDlg .dbody');if(p)box.scrollTop+=p.getBoundingClientRect().top-box.getBoundingClientRect().top-8});
+$$('.fn').forEach(b=>b.onclick=()=>{const n=$('#notebox');n.innerHTML=b.dataset.note;n.hidden=false});
+$$('[data-show]').forEach(b=>b.onclick=()=>{const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);$$(b.dataset.show).forEach(e=>e.hidden=!on)});
+})();
+</script>
+<script>
+/* 朗读（浏览器语音合成：按句朗读、高亮并滚动到当前句，可暂停、调语速、选音色） */
+(function(){
+var synth=window.speechSynthesis;
+if(!synth||typeof SpeechSynthesisUtterance==='undefined')return;
+var SPEEDS=[['慢',.8],['标准',1],['快',1.25]];
+function mk(tag,txt,attrs){var e=document.createElement(tag);if(txt!=null)e.textContent=txt;for(var k in(attrs||{}))e.setAttribute(k,attrs[k]);return e}
+
+window.RDInit=function(cfg){
+  var host=cfg.host(),box=cfg.scroller(),bar=mk('div',null,{'class':'rdbar '+(cfg.mode==='modal'?'rd-modal':'rd-dlg')});
+  if(!host||!box)return;
+  var bPlay=mk('button','▶ 朗读全文',{type:'button','aria-pressed':'false'});
+  var bPause=mk('button','暂停',{type:'button'});bPause.hidden=true;
+  var bSpeed=mk('button','语速：标准',{type:'button',title:'切换朗读语速'});
+  var sel=mk('select',null,{'aria-label':'朗读音色',title:'朗读音色'});sel.hidden=true;
+  bar.append(bPlay,bPause,bSpeed,sel);
+  cfg.place(bar);
+
+  var si=1,q=[],qi=0,gen=0,paused=false,cur=null;
+  /* 音色：优先 Edge 的 Natural/Online 神经网络语音 */
+  function score(v){return(/Natural/i.test(v.name)?8:0)+(/Online/i.test(v.name)?4:0)+(/zh[-_]CN/i.test(v.lang)?2:0)+(/Xiaoxiao|晓晓|Yunxi|云希/i.test(v.name)?1:0)}
+  function zh(){return synth.getVoices().filter(function(v){return /^zh|cmn/i.test(v.lang)}).sort(function(a,b){return score(b)-score(a)})}
+  function fill(){var vs=zh(),saved=null;try{saved=localStorage.getItem('rd-voice')}catch(e){}
+    sel.innerHTML='';vs.forEach(function(v){var o=mk('option',v.name.replace(/^Microsoft /,'').replace(/ - .*$/,''));o.value=v.name;sel.appendChild(o)});
+    if(saved&&vs.some(function(v){return v.name===saved}))sel.value=saved;
+    sel.hidden=vs.length<2}
+  sel.onchange=function(){try{localStorage.setItem('rd-voice',sel.value)}catch(e){}};
+  fill();if(synth.addEventListener)synth.addEventListener('voiceschanged',fill);else synth.onvoiceschanged=fill;
+  function voice(){var vs=zh();return vs.filter(function(v){return v.name===sel.value})[0]||vs[0]}
+
+  /* 取可朗读的段落/句子，跳过段号、注释序号、参考译文 */
+  function textOf(el){var c=el.cloneNode(true);
+    c.querySelectorAll('.pn,sup,.trans,.notebox,script,style').forEach(function(x){x.remove()});
+    c.querySelectorAll('b').forEach(function(b){if(/^\s*\d+\s*$/.test(b.textContent))b.remove()});
+    c.querySelectorAll('br').forEach(function(b){b.replaceWith('\n')});
+    return c.textContent}
+  function units(root){var out=[];
+    root.querySelectorAll('h3,h4,p').forEach(function(el){
+      if(el.closest('.trans,.notebox')||el.hidden||el.classList.contains('no-indent'))return;
+      var sg=el.querySelectorAll('.sg');
+      if(sg.length)sg.forEach(function(s){out.push([s,textOf(s)])});else out.push([el,textOf(el)])});
+    return out}
+  function split(t){var r=[];
+    t.split('\n').forEach(function(line){
+      (line.match(/[^。！？；]+[。！？；]*[”’」』）)]*/g)||[]).forEach(function(s){
+        s=s.trim();if(!/[一-鿿A-Za-z0-9]/.test(s))return;
+        while(s.length>90){var k=s.slice(0,90).search(/[，、：][^，、：]*$/);if(k<20)k=89;r.push(s.slice(0,k+1));s=s.slice(k+1)}
+        if(s)r.push(s)})});
+    return r}
+
+  function show(el){
+    if(cur===el)return;if(cur)cur.classList.remove('rd-now');cur=el;
+    if(!el)return;el.classList.add('rd-now');
+    var off=(cfg.mode==='modal'?0:bar.offsetHeight)+12;
+    box.scrollTo({top:box.scrollTop+el.getBoundingClientRect().top-box.getBoundingClientRect().top-off,behavior:'smooth'})}
+  function ui(on){bPlay.setAttribute('aria-pressed',on);bPlay.textContent=on?'■ 停止朗读':'▶ 朗读全文';bPause.hidden=!on;paused=false;bPause.textContent='暂停'}
+  function stop(){gen++;try{synth.cancel()}catch(e){}ui(false);show(null)}
+  function next(g){
+    if(g!==gen)return;
+    if(qi>=q.length){stop();return}
+    var it=q[qi],u=new SpeechSynthesisUtterance(it[1]);
+    u.lang='zh-CN';u.rate=SPEEDS[si][1];try{var v=voice();if(v)u.voice=v}catch(e){}
+    show(it[0]);
+    u.onend=function(){if(g!==gen)return;qi++;next(g)};
+    u.onerror=function(e){if(g!==gen)return;if(e.error==='canceled'||e.error==='interrupted')return;stop()};
+    synth.speak(u)}
+  bPlay.onclick=function(){
+    if(bPlay.getAttribute('aria-pressed')==='true'){stop();return}
+    stop();q=[];qi=0;
+    units(cfg.text()).forEach(function(u){split(u[1]).forEach(function(s){q.push([u[0],s])})});
+    if(!q.length)return;
+    var g=++gen;ui(true);next(g)};
+  bPause.onclick=function(){if(paused){synth.resume();paused=false;bPause.textContent='暂停'}else{synth.pause();paused=true;bPause.textContent='继续'}};
+  bSpeed.onclick=function(){si=(si+1)%SPEEDS.length;bSpeed.textContent='语速：'+SPEEDS[si][0]};
+  cfg.onStop(stop);
+  addEventListener('pagehide',function(){try{synth.cancel()}catch(e){}});
+};
+})();
+
+RDInit({mode:'dlg',host:function(){return document.querySelector('#textDlg .dbody')},scroller:function(){return document.querySelector('#textDlg .dbody')},
+place:function(b){var h=document.querySelector('#textDlg .dbody');h.insertBefore(b,h.firstChild)},
+text:function(){return document.querySelector('#textDlg #fulltext, #textDlg .full')},
+onStop:function(f){document.getElementById('textDlg').addEventListener('close',f)}});
+</script>
+</body>
+</html>
